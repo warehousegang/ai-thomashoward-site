@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI quick-win checklist · Thomas Howard</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header></header>
+<main>
+<div class="w narrow page-top">
+  <h1>The AI quick-win checklist</h1>
+  <p class="lead">Answer yes or no to each question. Every yes is a candidate for AI. The area with the most yeses is where to start.</p>
+</div>
+<div class="w narrow body" id="list"></div>
+<div class="w narrow body">
+  <h2>Pick your first project</h2>
+  <p>For each yes, score three things from 1 to 3: how often it happens, how many people do it, and how easy the output is to check. Multiply them. The highest score is your first project.</p>
+  <p>A score of 18 or more usually pays back within a month. Under 8, leave it for later.</p>
+  <div class="final" style="border-radius:12px;margin-top:32px;padding:40px 20px">
+    <h2>Want a second opinion?</h2>
+    <p>The AI Opportunity Audit does this across your whole firm in two weeks, with hours and dollars for each win.</p>
+    <a class="btn" data-book href="#">Book a 30-minute call</a>
+  </div>
+</div>
+</main>
+<footer></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script>
+{
+const areas=[["Client intake and onboarding",["Do new clients fill in forms that staff then retype into another system?","Do you write engagement letters or onboarding emails that are mostly the same each time?","Does someone chase clients for missing documents by hand?"]],["Documents, drafting and review",["Do staff write first drafts of routine documents, memos or reports from scratch?","Do people spend time searching past files for a clause, answer or template?","Is there a review step where someone checks documents against a fixed list of rules?"]],["Email, meetings and follow-ups",["Do client emails often ask questions your team has answered many times before?","Do meeting notes get written up by hand, or not at all?","Do action items from meetings get lost between people?"]],["Reporting, billing and month-end",["Does someone build the same weekly or monthly report by copying data between tools?","Do time entries or invoices need cleanup before they go out?","Does month-end involve matching records across spreadsheets?"]]];
+document.getElementById('list').innerHTML=areas.map((a,i)=>`<h2>${i+1}. ${a[0]}</h2><ul class="check">${a[1].map(q=>`<li>${q}</li>`).join('')}</ul>`).join('');
+}
+</script>
+</body>
+</html>

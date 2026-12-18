@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI Opportunity Audit · Thomas Howard</title>
+<meta name="description" content="A two-week, fixed-price AI audit for professional services firms: interviews, ranked AI opportunities, a 90-day roadmap and one quick win built.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header></header>
+<main>
+<div class="w page-top">
+  <h1>The AI Opportunity Audit</h1>
+  <p class="lead">Two weeks, $3,500 fixed, about three hours of your team's time. You finish with a plan you can act on and one change already working.</p>
+  <a class="btn" data-book href="#">Book a 30-minute call</a>
+</div>
+
+<section class="s"><div class="w">
+  <h2>How it works</h2>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="s"><div class="w fit">
+  <div><h3>What you get</h3><ul>
+    <li>A ranked list of 5 to 10 AI opportunities, each with hours saved per month, cost, risk and effort</li>
+    <li>A 90-day roadmap with owners and order of work</li>
+    <li>Tool recommendations that fit what you already use</li>
+    <li>A plain-language AI use policy your staff can follow</li>
+    <li>One quick win built and running before we finish</li></ul></div>
+  <div><h3>What I need from you</h3><ul>
+    <li>A 60-minute kickoff with leadership</li>
+    <li>Two 30-minute interviews with people doing the work</li>
+    <li>Read-only look at the tools involved, or a screen share</li>
+    <li>A 60-minute review of the findings</li></ul></div>
+</div></section>
+
+<section class="s"><div class="w narrow">
+  <h2>Common questions</h2>
+  <h3 style="margin-top:24px">Do we need to buy new software?</h3><p class="mute">Usually not at first. Most quick wins run on tools firms already pay for, such as Microsoft 365, Google Workspace and their practice management system.</p>
+  <h3 style="margin-top:24px">What about client confidentiality?</h3><p class="mute">Every recommendation states what data it touches and which settings keep it private. Confidential client data never goes into a tool without your approval.</p>
+  <h3 style="margin-top:24px">What happens after the audit?</h3><p class="mute">You can run the roadmap yourselves, or keep me on as fractional Head of AI to deliver it. The audit fee is credited to month one if you continue within 30 days.</p>
+</div></section>
+
+<section class="final"><div class="w">
+  <h2>See if the audit fits your firm</h2>
+  <p>A 30-minute call, no pitch deck. If an audit isn't worth it for you, I'll say so.</p>
+  <a class="btn" data-book href="#">Book a call</a>
+</div></section>
+</main>
+<footer></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script>
+{
+const steps=[["Week 1","Kickoff","A 60-minute call with leadership on goals, tools and the work that eats the most time."],["Week 1","Team interviews","Two short interviews with the people doing the work, plus a look at your current tools."],["Week 2","Ranked wins","A report of 5 to 10 AI opportunities, each with hours saved, cost, risk and what it takes."],["Week 2","Roadmap and a quick win","A 90-day plan, and one win built and working before we finish."]];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div><em>${s[0]}</em><h3>${s[1]}</h3><p class="mute">${s[2]}</p></div>`).join('');
+}
+</script>
+</body>
+</html>

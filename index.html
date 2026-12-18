@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thomas Howard · Applied AI</title>
+<meta name="claude:search" content="A consulting website for an applied AI consultant who runs fixed-price AI Opportunity Audits and fractional Head of AI work for mid-sized professional services firms. Visitors see a sample audit summary, the process, pricing, a free checklist signup and a call booking button. Clean white pages with a bold green band, like a B2B services site.">
+<meta name="description" content="Fixed-price AI Opportunity Audits and fractional AI leadership for accounting, law, engineering and agency firms with 50 to 500 people.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header></header>
+<main>
+<div class="w hero">
+  <div>
+    <h1>Find the hours AI can give back to your firm in two weeks</h1>
+    <p class="lead">A fixed-price AI Opportunity Audit for accounting, law, engineering and agency firms with 50 to 500 people. You get a ranked list of AI wins with the hours and dollars each saves, a 90-day plan, and one win built while we work together.</p>
+    <div class="cta"><a class="btn" data-book href="#">Book a 30-minute call</a><a class="btn alt" href="audit.html">See how the audit works</a></div>
+  </div>
+  <div class="report" aria-label="Sample audit summary">
+    <div class="top"><b>AI Opportunity Audit: summary</b><span>Ranked by hours saved per month</span></div>
+    <div id="wins"></div>
+    <p class="note">Sample report for a 120-person accounting firm, for illustration only.</p>
+  </div>
+</div>
+
+<div class="band"><div class="w">
+  <div><b>2 weeks</b>From kickoff to your roadmap</div>
+  <div><b>$3,500</b>Fixed price, credited to month one if you continue</div>
+  <div><b>30 years</b>Building software, now building with AI every day</div>
+</div></div>
+
+<section class="s"><div class="w">
+  <h2>Three ways to work together</h2>
+  <p class="mute" style="max-width:40em">Start with the audit. Keep going only if the numbers make sense.</p>
+  <div class="grid3" id="prices"></div>
+</div></section>
+
+<section class="s"><div class="w fit" style="align-items:center">
+  <div>
+    <h2>Free: the AI quick-win checklist</h2>
+    <p class="mute">Twelve questions that show where AI will save your firm the most time this quarter. One page, five minutes, plus a short weekly email with practical AI wins for firms like yours.</p>
+  </div>
+  <div>
+    <form class="signup"><label for="em1" class="mute" style="flex-basis:100%;font-size:14px">Work email</label><input id="em1" type="email" required autocomplete="email" placeholder="you@yourfirm.com"><button class="btn" type="submit">Send me the checklist</button></form>
+    <p class="msg" aria-live="polite"></p>
+  </div>
+</div></section>
+
+<section class="final"><div class="w">
+  <h2>Book a 30-minute call</h2>
+  <p>We'll talk through where your team loses the most time, and I'll tell you honestly whether an audit is worth it for your firm.</p>
+  <a class="btn" data-book href="#">Book a call</a>
+</div></section>
+</main>
+<footer></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script>
+{
+const wins=[["Client intake and engagement letters",62],["Month-end reconciliation prep",48],["First drafts of client emails",35],["Meeting notes into tasks",22],["Proposal and SOW drafting",18]];
+const max=wins[0][1];
+document.getElementById('wins').innerHTML=wins.map((w,i)=>`<div class="row"><span class="n">${i+1}</span><div>${w[0]}<div class="bar"><i style="width:${w[1]/max*100}%"></i></div></div><span class="h">${w[1]} hrs</span></div>`).join('');
+const prices=[["AI Opportunity Audit","$3,500","fixed, 2 weeks",["Ranked AI wins with hours and dollars","90-day roadmap","One quick win built","Fee credited to month one"],1],["Fractional Head of AI","$8,000","per month, 3-month minimum",["About one day a week","Roll out the roadmap","Staff training and AI policy","Monthly results report"],0],["Automation build","$5,000+","fixed price per workflow",["Intake, drafting or review workflows","Built on tools you already use","Documented and handed over"],0]];
+document.getElementById('prices').innerHTML=prices.map(p=>`<div class="p${p[4]?' main':''}"><h3>${p[0]}</h3><div class="amt">${p[1]}</div><span class="mute" style="font-size:14px">${p[2]}</span><ul>${p[3].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+}
+</script>
+</body>
+</html>
