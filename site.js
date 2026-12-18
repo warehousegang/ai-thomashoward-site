@@ -29,7 +29,7 @@
       if (!S.kitFormAction) { msg.textContent = 'Signup opens soon. Connect on LinkedIn in the meantime.'; return; }
       try {
         await fetch(S.kitFormAction, { method: 'POST', mode: 'no-cors', body: new URLSearchParams({ email_address: email }) });
-        msg.textContent = 'Check your inbox for the checklist.';
+        msg.textContent = 'Almost done: click the confirm link in the email we just sent. If you don\'t see it in a few minutes, check your spam or junk folder and mark it as not spam.';
         f.reset();
       } catch { msg.textContent = 'Something went wrong. Please try again.'; }
     });
